@@ -2,6 +2,14 @@
   "channelUrl": "https://www.youtube.com/@endorfinworld/videos",
   "episodes": [
     {
+      "youtubeId": "9E9h_U9GXSc",
+      "date": "2026-11-12",
+      "title": "Vai mēs vēl protam mīlēt?",
+      "guests": "Sanita Aišpure, Kristīne Balode",
+      "thumb": "https://i2.ytimg.com/vi/9E9h_U9GXSc/hqdefault.jpg",
+      "listTitle": "Vai mēs vēl protam mīlēt?"
+    },
+    {
       "youtubeId": "WLZoRQhgU78",
       "date": "2026-11-05",
       "title": "Kāpēc mūs pievelk cilvēki, ar kuriem nespējam būt laimīgi?",
@@ -384,14 +392,6 @@
       "guests": "KRIPTOVALŪTA. Mārtiņš Beņķītis.",
       "thumb": "https://i.ytimg.com/vi/W3PlHB86-_E/maxresdefault.jpg",
       "listTitle": "Lielākā afēra 21. gs"
-    },
-    {
-      "youtubeId": "ekTkbZ8SO2c",
-      "date": "2025-12-31",
-      "title": "VISI NEVAR BŪT UZŅĒMĒJI, Jānis Stabiņš.",
-      "guests": "",
-      "thumb": "https://i.ytimg.com/vi/ekTkbZ8SO2c/maxresdefault.jpg",
-      "listTitle": "VISI NEVAR BŪT UZŅĒMĒJI, Jānis Stabiņš."
     }
   ]
 }
