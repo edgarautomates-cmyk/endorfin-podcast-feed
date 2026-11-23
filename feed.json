@@ -2,12 +2,28 @@
   "channelUrl": "https://www.youtube.com/@endorfinworld/videos",
   "episodes": [
     {
+      "youtubeId": "y6iQfJx6b_w",
+      "date": "2026-11-19",
+      "title": "Biznesa tumšā puse, par kuru klusē.",
+      "guests": "Dāvis Dudelis, Ketija Karlsone",
+      "thumb": "https://i2.ytimg.com/vi/y6iQfJx6b_w/hqdefault.jpg",
+      "listTitle": "Biznesa tumšā puse, par kuru klusē."
+    },
+    {
+      "youtubeId": "bL9gkTvowsM",
+      "date": "2026-11-17",
+      "title": "Kas atņem enerģiju? Kā atbrīvoties no enerģijas zuduma?",
+      "guests": "",
+      "thumb": "https://i3.ytimg.com/vi/bL9gkTvowsM/hqdefault.jpg",
+      "listTitle": "Kas atņem enerģiju? Kā atbrīvoties no enerģijas zuduma?"
+    },
+    {
       "youtubeId": "9E9h_U9GXSc",
       "date": "2026-11-12",
-      "title": "Vai mēs vēl protam mīlēt?",
-      "guests": "Sanita Aišpure, Kristīne Balode",
+      "title": "Kāpēc cilvēki izvēlas vientulību?",
+      "guests": "Sanita Aišpure, Kristīne Balode.",
       "thumb": "https://i2.ytimg.com/vi/9E9h_U9GXSc/hqdefault.jpg",
-      "listTitle": "Vai mēs vēl protam mīlēt?"
+      "listTitle": "Kāpēc cilvēki izvēlas vientulību?"
     },
     {
       "youtubeId": "WLZoRQhgU78",
@@ -376,22 +392,6 @@
       "guests": "",
       "thumb": "https://i.ytimg.com/vi/yEcRWK5V5yE/maxresdefault.jpg",
       "listTitle": "Personīgais zīmols: vai tu pārdod sevi vai savu dvēseli? Elīna Didrihsone"
-    },
-    {
-      "youtubeId": "dj-yVAPlzTM",
-      "date": "2026-01-14",
-      "title": "Vai bērns var būt veiksmīgs dzīvē bez izglītības?",
-      "guests": "",
-      "thumb": "https://i.ytimg.com/vi/dj-yVAPlzTM/maxresdefault.jpg",
-      "listTitle": "Vai bērns var būt veiksmīgs dzīvē bez izglītības?"
-    },
-    {
-      "youtubeId": "W3PlHB86-_E",
-      "date": "2026-01-07",
-      "title": "Lielākā afēra 21. gs",
-      "guests": "KRIPTOVALŪTA. Mārtiņš Beņķītis.",
-      "thumb": "https://i.ytimg.com/vi/W3PlHB86-_E/maxresdefault.jpg",
-      "listTitle": "Lielākā afēra 21. gs"
     }
   ]
 }
