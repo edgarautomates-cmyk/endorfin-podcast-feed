@@ -2,6 +2,14 @@
   "channelUrl": "https://www.youtube.com/@endorfinworld/videos",
   "episodes": [
     {
+      "youtubeId": "MuZwfYVxTPc",
+      "date": "2026-11-26",
+      "title": "Kāpēc tu vairs neproti apstāties?",
+      "guests": "Agnese Muižniece, Elīna Šukajeva.",
+      "thumb": "https://i2.ytimg.com/vi/MuZwfYVxTPc/hqdefault.jpg",
+      "listTitle": "Kāpēc tu vairs neproti apstāties?"
+    },
+    {
       "youtubeId": "y6iQfJx6b_w",
       "date": "2026-11-19",
       "title": "Biznesa tumšā puse, par kuru klusē.",
@@ -384,14 +392,6 @@
       "guests": "Dana Ludviga, Kārlis Apalups",
       "thumb": "https://i.ytimg.com/vi/VyiRuT7qRPg/maxresdefault.jpg",
       "listTitle": "Klikšķis, kas var tev izmaksāt visu."
-    },
-    {
-      "youtubeId": "yEcRWK5V5yE",
-      "date": "2026-01-21",
-      "title": "Personīgais zīmols: vai tu pārdod sevi vai savu dvēseli? Elīna Didrihsone",
-      "guests": "",
-      "thumb": "https://i.ytimg.com/vi/yEcRWK5V5yE/maxresdefault.jpg",
-      "listTitle": "Personīgais zīmols: vai tu pārdod sevi vai savu dvēseli? Elīna Didrihsone"
     }
   ]
 }
