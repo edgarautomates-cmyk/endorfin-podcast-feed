@@ -2,12 +2,20 @@
   "channelUrl": "https://www.youtube.com/@endorfinworld/videos",
   "episodes": [
     {
+      "youtubeId": "WZ50BDfxdZQ",
+      "date": "2026-12-03",
+      "title": "Kas mūs sagaida 2027. gadā?Inta Blūma.",
+      "guests": "",
+      "thumb": "https://i4.ytimg.com/vi/WZ50BDfxdZQ/hqdefault.jpg",
+      "listTitle": "Kas mūs sagaida 2027. gadā?Inta Blūma."
+    },
+    {
       "youtubeId": "MuZwfYVxTPc",
       "date": "2026-11-26",
-      "title": "Kāpēc tu vairs neproti apstāties?",
+      "title": "Vai uzturs spēj tevi pasargāt?",
       "guests": "Agnese Muižniece, Elīna Šukajeva.",
       "thumb": "https://i2.ytimg.com/vi/MuZwfYVxTPc/hqdefault.jpg",
-      "listTitle": "Kāpēc tu vairs neproti apstāties?"
+      "listTitle": "Vai uzturs spēj tevi pasargāt?"
     },
     {
       "youtubeId": "y6iQfJx6b_w",
@@ -384,14 +392,6 @@
       "guests": "Rolands Černis, Kaspars Zlidnis",
       "thumb": "https://i.ytimg.com/vi/NcZualQactk/maxresdefault.jpg",
       "listTitle": "Kas padara cilvēkus nelaimīgus?! EGO."
-    },
-    {
-      "youtubeId": "VyiRuT7qRPg",
-      "date": "2026-01-28",
-      "title": "Klikšķis, kas var tev izmaksāt visu.",
-      "guests": "Dana Ludviga, Kārlis Apalups",
-      "thumb": "https://i.ytimg.com/vi/VyiRuT7qRPg/maxresdefault.jpg",
-      "listTitle": "Klikšķis, kas var tev izmaksāt visu."
     }
   ]
 }
