@@ -2,6 +2,14 @@
   "channelUrl": "https://www.youtube.com/@endorfinworld/videos",
   "episodes": [
     {
+      "youtubeId": "xlAP4V_CiMU",
+      "date": "2026-12-17",
+      "title": "Vai ChatGPT attīsta tavu domāšanu vai padara slinkāku?",
+      "guests": "Kristīne Stakena un Santa Lasmane",
+      "thumb": "https://i1.ytimg.com/vi/xlAP4V_CiMU/hqdefault.jpg",
+      "listTitle": "Vai ChatGPT attīsta tavu domāšanu vai padara slinkāku?"
+    },
+    {
       "youtubeId": "xI2n2rzxXp8",
       "date": "2026-12-10",
       "title": "Mēs visi esam aktieri - kāpēc baidāmies būt paši?",
@@ -376,22 +384,6 @@
       "guests": "",
       "thumb": "https://i.ytimg.com/vi_webp/sUggnAfF0vk/maxresdefault.webp",
       "listTitle": "Kāpēc cilvēki, kuriem ir viss, joprojām ir nelaimīgi? Arturs Kostins."
-    },
-    {
-      "youtubeId": "lklxIJY7Qvk",
-      "date": "2026-02-18",
-      "title": "Kāpēc mēs atkal un atkal pievelkam viena tipa partnerus?Anna Petrikina, Laura Šeine Siliņa.",
-      "guests": "",
-      "thumb": "https://i.ytimg.com/vi/lklxIJY7Qvk/maxresdefault.jpg",
-      "listTitle": "Kāpēc mēs atkal un atkal pievelkam viena tipa partnerus?Anna Petrikina, Laura Šeine Siliņa."
-    },
-    {
-      "youtubeId": "Mn9vXiQfSLc",
-      "date": "2026-02-11",
-      "title": "Emocionālā krāpšana sākas Instagamā.",
-      "guests": "Kristaps Ozoliņš, Kristīne Kreile",
-      "thumb": "https://i.ytimg.com/vi/Mn9vXiQfSLc/maxresdefault.jpg",
-      "listTitle": "Emocionālā krāpšana sākas Instagamā."
     }
   ]
 }

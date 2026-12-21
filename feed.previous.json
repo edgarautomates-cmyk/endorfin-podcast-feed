@@ -2,6 +2,14 @@
   "channelUrl": "https://www.youtube.com/@endorfinworld/videos",
   "episodes": [
     {
+      "youtubeId": "xI2n2rzxXp8",
+      "date": "2026-12-10",
+      "title": "Mēs visi esam aktieri - kāpēc baidāmies būt paši?",
+      "guests": "Mārtiņš Upenieks , Lelde Dreimane.",
+      "thumb": "https://i1.ytimg.com/vi/xI2n2rzxXp8/hqdefault.jpg",
+      "listTitle": "Mēs visi esam aktieri - kāpēc baidāmies būt paši?"
+    },
+    {
       "youtubeId": "WZ50BDfxdZQ",
       "date": "2026-12-03",
       "title": "Kas mūs sagaida 2027. gadā?Inta Blūma.",
@@ -384,14 +392,6 @@
       "guests": "Kristaps Ozoliņš, Kristīne Kreile",
       "thumb": "https://i.ytimg.com/vi/Mn9vXiQfSLc/maxresdefault.jpg",
       "listTitle": "Emocionālā krāpšana sākas Instagamā."
-    },
-    {
-      "youtubeId": "NcZualQactk",
-      "date": "2026-02-04",
-      "title": "Kas padara cilvēkus nelaimīgus?! EGO.",
-      "guests": "Rolands Černis, Kaspars Zlidnis",
-      "thumb": "https://i.ytimg.com/vi/NcZualQactk/maxresdefault.jpg",
-      "listTitle": "Kas padara cilvēkus nelaimīgus?! EGO."
     }
   ]
 }
